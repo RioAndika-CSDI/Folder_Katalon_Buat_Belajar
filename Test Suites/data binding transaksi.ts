@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>data binding transaksi</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>3</numberOfRerun>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>a9ba3a87-40ea-48ac-9ff9-0d86b8515151</testSuiteGuid>
+   <testCaseLink>
+      <guid>f49f1aa2-ed41-4d43-8e6f-4819e1827d5c</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Transaksi/test</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>fa749915-26dd-46ef-91d1-5d22391b666b</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/data binding transaksi</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>fa749915-26dd-46ef-91d1-5d22391b666b</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>produk</value>
+         <variableId>ef995e9a-4758-439e-951a-bc04bf26b35c</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>fa749915-26dd-46ef-91d1-5d22391b666b</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>username</value>
+         <variableId>b17c40e7-8941-4096-b790-e9448a82f2cf</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>fa749915-26dd-46ef-91d1-5d22391b666b</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>password</value>
+         <variableId>ab79f7fd-3035-41e6-94d8-752324f14640</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>fa749915-26dd-46ef-91d1-5d22391b666b</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>firstname</value>
+         <variableId>7c9671e6-8fd5-446c-ac88-dc63513c09ff</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>fa749915-26dd-46ef-91d1-5d22391b666b</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>lastname</value>
+         <variableId>9e34f1c4-49c1-47e8-8e53-178b9eea05cc</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>fa749915-26dd-46ef-91d1-5d22391b666b</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>postalcode</value>
+         <variableId>db79cc48-9ee9-4727-a6ab-ef1ee3daa346</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>
